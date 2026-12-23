@@ -2,6 +2,7 @@
 
 Aspiring Data Scientist  with hands-on experience in Python, SQL, machine learning, EDA and interactive analytics. Experienced in building ML models, data-driven dashboards and NLP/LLM applications using Scikit-learn, Pandas and Streamlit.
 
+
 - 🔭 Worked as a Data Science Intern at Unified Mentor
 - 🌱 Exploring LLMs, Prompt Engineering, and applied NLP
 - 💼 Open to entry-level **Data Scientist / Data Analyst / AI Engineer** roles
